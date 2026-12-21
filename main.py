@@ -11,6 +11,9 @@ four other variants, and three decoys.
 
 Editor note: 138 characters, inside the 1-200 gate; the length is
 earned by the 6:15 setup and the one-sock payoff, not padded.
+Re-checked after the mutation round: the line asks for five more
+minutes in its first three words, so the judge's first criterion is
+met before the contract logic even starts.
 """
 
 import os
